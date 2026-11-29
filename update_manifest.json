@@ -3,9 +3,9 @@
   "product_id": "routineoff.word-count-business.windows",
   "channel": "stable",
   "key_id": "routineoff-wct-2026-01",
-  "version": "1.5.8",
-  "url": "https://github.com/TranscriptionToolPPT/word-count-business-updates/releases/download/v1.5.8/WordCountTool_Update_1.5.8.zip",
-  "sha256": "bc020962a6d24750cb4ecdea28e6322425405c569e2800df32ac31b3ab1d9126",
-  "notes": "Improves scanned document reading, page direction detection, and word-count reliability.",
-  "signature": "uxBlGky1n7ItJVWIp1EgC3lsiMm5+jeTrtraAAQ1PcSNlVORR62wZqamSL/QNErR2PLmA14eniPmGccVSpUqBA=="
+  "version": "1.5.9",
+  "url": "https://github.com/TranscriptionToolPPT/word-count-business-updates/releases/download/v1.5.9/WordCountTool_Update_1.5.9_app.zip",
+  "sha256": "6fe97a8f557e72600085a456d29807ab49d076027f7b4b7b879b5dd7249da424",
+  "notes": "Fixes clipped instructions on the Support screen.",
+  "signature": "mj18UHoINjGHgZDBHmsShN6rRwgxj3qotprRrQpzDkk0H5mvZDh311xEx3PjYdZZp8ZytiusdOa31QRY0H+nCA=="
 }
